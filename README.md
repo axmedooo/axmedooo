@@ -16,4 +16,4 @@ Right now I am going deeper into ASP.NET Core and Entity Framework, writing code
 
 [**Runeveil**](https://github.com/axmedooo/runeveil) - a pixel art dungeon RPG that runs in the browser. Fight monsters, level up and loot weapons and armor. [Play it here](https://axmedooo.github.io/runeveil/)
 
-[LinkedIn](https://www.linkedin.com/in/ahmet-allahverdiyev-46437122b)
+[Website](https://axmedooo.github.io) · [LinkedIn](https://www.linkedin.com/in/ahmet-allahverdiyev-46437122b)
