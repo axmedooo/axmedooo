@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/header.svg" alt="Ahmad - C# / .NET Developer" width="100%">
+<img src="assets/header-ahmad.svg" alt="Ahmad - C# / .NET Developer" width="100%">
 </p>
 
 ### Hi,
