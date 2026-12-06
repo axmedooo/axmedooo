@@ -9,7 +9,7 @@ I am a C# developer. I build desktop applications, web APIs and small tools with
 Right now I am going deeper into ASP.NET Core and Entity Framework, writing code every day and learning by building real projects. You can find my work in the repositories below.
 
 <p>
-<img src="assets/badges.svg" alt="C#, .NET, ASP.NET Core, Entity Framework, LINQ, SQL Server, WinForms, WPF, Git, Visual Studio" width="100%">
+<img src="assets/badges.svg" alt="C#, .NET, ASP.NET Core, Entity Framework, LINQ, SQL Server, WinForms, WPF, Git, Visual Studio, Excel, C++, Akinsoft, AWS" width="100%">
 </p>
 
 ### Projects
